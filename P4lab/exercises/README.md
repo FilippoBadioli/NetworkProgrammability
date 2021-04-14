@@ -1,6 +1,6 @@
 # P4 Tutorial
 
-## Introduction
+## Official P4 exercises
 
 This is the P4 exercises repo for the NetProg Course, Welcome!
 
@@ -20,7 +20,7 @@ The next one belongs to the Ulisse Research lab https://ulisse.unibo.it
 3. In Network Monitoring, Control and Caching (DVAD43)
 * [MRI - Telemetry collection](./mri)
 
-**Some examples to kick off the repo:**
+## Ulisse P4 exercises
 
 |   [**Simple network with ingress 2 egress cloning**](./clone_examples/basic/) |                         Description                          |  
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
