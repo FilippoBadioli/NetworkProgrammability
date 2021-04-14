@@ -22,6 +22,8 @@ The next one belongs to the Ulisse Research lab https://ulisse.unibo.it
 
 ## Ulisse P4 exercises
 
+4. Packet Mirroring
+
 |   [**Simple network with ingress 2 egress cloning**](./clone_examples/basic/) |                         Description                          |  
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
 | <img src="misc/img/P4img-basic.png" alt="basic-i2e.png" style="zoom:30%;"/> | A 3 hosts, 1 switch network that clones every packet exchanged between h1 and h2 to h3. The clone happens between the ingress and egress queue.|
@@ -33,6 +35,16 @@ The next one belongs to the Ulisse Research lab https://ulisse.unibo.it
 |   <img src="misc/img/P4img-multiple_cloning.png" alt="multiple_cloning.png" style="zoom:50%;"/> |A 6 hosts, 1 switch network that clones every packet exchanged coming from h1 to h4, from h2 to h5 and from h3 to h6.|
 |   [**Programmable cloning**](./clone_examples/dynamic_fw) |   **Description**                            |  
 |   <img src="misc/img/P4img-dynamic_fw.png" alt="programmable.png" style="zoom:50%;"/> |A 5 hosts, 1 switch network in which host1 sets which cloning channel is enabled at the moment.|
+
+5. Asymmetric Flow Detection without window
+* [Asymmetric Flow Detection with drop-only behavior and without window time](./5_asymmetric_flow)
+
+6. Asymmetric Flow Detection with Window
+* [Asymmetric Flow Detection with Windows Time](./6_asymmetric_flow_window_master)
+
+5. Delay Link 
+* [Delay Link Calculation](./7_P4_delayLink)
+
 
 <!-- **Algorithms to calculate One Way Delay(OWD) of a link ~ NOT SUPPORTED ANYMORE**
 |   [**Controller in the loop**](./test_algorithms/Controller_in_the_loop/) |                         Description                          |  
