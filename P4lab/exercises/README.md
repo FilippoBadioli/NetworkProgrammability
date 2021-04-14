@@ -1,12 +1,13 @@
 # P4 Tutorial
 
-## Official P4 exercises
-
 This is the P4 exercises repo for the NetProg Course, Welcome!
 
-The first 3 main exercises are taken from https://git.cse.kau.se/courses/dvad40/vt19/-/tree/master/P4lab/exercises and from the official P4 tutorial from p4.org.
+The first 3 main exercises are taken from https://git.cse.kau.se/courses/dvad40/vt19/-/tree/master/P4lab/exercises 
+and from the official P4 tutorial from https://p4.org.
 
 The next one belongs to the Ulisse Research lab https://ulisse.unibo.it
+
+## Official P4 exercises
 
 1. Introduction and Language Basics (DVAD41)
 * [Basic Forwarding](./basic)
@@ -48,18 +49,5 @@ The next one belongs to the Ulisse Research lab https://ulisse.unibo.it
 
 This repo would not have been possible without the help of:
 
-Amir Al Sadi @alsadiamir
-Fabio Merizzi @fmerizzi
-
-
-<!-- **Algorithms to calculate One Way Delay(OWD) of a link ~ NOT SUPPORTED ANYMORE**
-|   [**Controller in the loop**](./test_algorithms/Controller_in_the_loop/) |                         Description                          |  
-| :----------------------------------------------------------: | :----------------------------------------------------------: |
-| <img src="/misc/img/P4img-test_CLL.png" alt="cll.png" style="zoom:30%;"/> | A 4 hosts, 2 switch network that calculates OWD using a Controller-in-the-Loop method.|
-|   [**Many data loops**](./test_algorithms/Many_Data_Loops/) |                **Description**                                 | 
-| <img src="/misc/img/P4img-test_MDL.png" alt="mdl.png" style="zoom:30%;"/> | A 2 hosts, 2 switch network that calculates OWD using a Many-data-loops method.|
-|   [**TTL based looping**](./test_algorithms/TTL_Based_Looping/) |                **Description**                                 | 
-| <img src="/misc/img/P4img-test_TTL.png" alt="mdl.png" style="zoom:30%;"/> | A 2 hosts, 2 switch network that calculates OWD using a TTL-based-looping method.|
-|   [**OpenNetMon**](./test_algorithms/OpenNetMon/) |                **Description**                                 | 
-| <img src="/misc/img/P4img-test_CLL.png" alt="onm.png" style="zoom:30%;"/> | A 4 hosts, 2 switch network that calculates OWD using a OpenNetMon method.|
- -->
+* Amir Al Sadi @alsadiamir
+* Fabio Merizzi @fmerizzi
