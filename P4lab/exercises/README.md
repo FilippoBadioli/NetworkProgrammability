@@ -40,10 +40,16 @@ The next one belongs to the Ulisse Research lab https://ulisse.unibo.it
 * [Asymmetric Flow Detection with drop-only behavior and without window time](./5_asymmetric_flow)
 
 6. Asymmetric Flow Detection with Window
-* [Asymmetric Flow Detection with Windows Time](./6_asymmetric_flow_window_master)
+* [Asymmetric Flow Detection with Windows Time](./6_asymmetrical_flow_windows-master)
 
 5. Delay Link 
 * [Delay Link Calculation](./7_P4_delayLink)
+
+
+This repo would not have been possible without the help of:
+
+Amir Al Sadi @alsadiamir
+Fabio Merizzi @fmerizzi
 
 
 <!-- **Algorithms to calculate One Way Delay(OWD) of a link ~ NOT SUPPORTED ANYMORE**

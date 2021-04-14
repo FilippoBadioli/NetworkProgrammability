@@ -9,11 +9,9 @@ from scapy.all import Packet, IPOption
 from scapy.all import ShortField, IntField, LongField, BitField, FieldListField, FieldLenField
 from scapy.all import IP, TCP, UDP, Raw
 from scapy.layers.inet import _IPOption_HDR
-
-sys.path.append(".")
 from myTunnel_header import MyTunnel
 
-filenameS1 = "data_50ms_br.csv"
+filename = "data.csv"
 
 def get_if():
     ifs=get_if_list()
@@ -21,33 +19,34 @@ def get_if():
     for i in get_if_list():
         if "eth0" in i:
             iface=i
-            break
+            break;
     if not iface:
         print "Cannot find eth0 interface"
         exit(1)
     return iface
 
 def handle_pkt(pkt):
-    if MyTunnel in pkt:
+    if MyTunnel in pkt or (TCP in pkt and pkt[TCP].dport == 1234):
+	#timestamp = datetime.now()
+	f = open(filename,"a");
+	#print(filename);
         print "got a packet"
+	
+	#f.write(timestamp.strftime('%S.%f') + ",")
+	# print "TIMESTAMP-> " + timestamp.strftime('%M:%S.%f')
         pkt.show2()
 
-        if (pkt.ts_ing1 > 0) and (pkt.ts_eg1 > 0) and (pkt.ts_is2 > 0) and (pkt.ts_es2 > 0) and (pkt.ts_ing2 > 0) and (pkt.ts_eg2 > 0):
-            f = open(filenameS1,"a")
-            f.write(str(pkt.ts_ing1))
-            f.write(",")
-            f.write(str(pkt.ts_eg1))
-            f.write(",")
-            f.write(str(pkt.ts_is2))
-            f.write(",")
-            f.write(str(pkt.ts_es2))
-            f.write(",")
-            f.write(str(pkt.ts_ing2))
-            f.write(",")
-            f.write(str(pkt.ts_eg2))
-            f.write("\n")
-            f.close()
-            sys.stdout.flush()
+
+	st = pkt.sprintf("%MyTunnel.flag_4%")
+	print st[:-1]
+	f.write(st[:-1] + ",");
+	st = pkt.sprintf("%MyTunnel.flag_5%")
+	print st[:-1]
+	f.write(st[:-1] + ",");
+#        hexdump(pkt)
+#        print "len(pkt) = ", len(pkt)
+	f.close();
+        sys.stdout.flush()
 
 
 
