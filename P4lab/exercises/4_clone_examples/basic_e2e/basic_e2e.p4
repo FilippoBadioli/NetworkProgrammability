@@ -79,7 +79,7 @@ parser ParserImpl(packet_in packet, out headers hdr, inout metadata meta, inout 
 control egress(inout headers hdr, inout metadata meta, inout standard_metadata_t standard_metadata) {
     apply {
     if (hdr.ipv4.isValid() && hdr.ipv4.dstAddr==0x0a000002 &&  standard_metadata.instance_type == 0){
-        clone3(CloneType.E2E, (bit<32>)32w250, { standard_metadata });
+        /* TODO CLONE */;
       }
     }
 }

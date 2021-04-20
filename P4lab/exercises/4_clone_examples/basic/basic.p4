@@ -102,7 +102,7 @@ control ingress(inout headers hdr, inout metadata meta, inout standard_metadata_
     }
 
     @name(".do_copy") action do_copy() {
-        clone3(CloneType.I2E, (bit<32>)32w250, { standard_metadata });
+        /* TODO CLONE */ ;
     }
     @name(".mycopy") table mycopy {
         actions = {
