@@ -1,0 +1,10 @@
+In questa repo c'è il basic che è il delay link che non funziona bene coi flag ma comunica
+
+./receive su h1
+
+su h2  python send.py 10.0.1.1 ciao --dst_id 2 --flag_3 1
+
+
+il .old è invece il mytunnel classico
+
+
