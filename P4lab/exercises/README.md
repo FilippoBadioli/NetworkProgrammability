@@ -9,16 +9,16 @@ The next one belongs to the Ulisse Research lab https://ulisse.unibo.it
 
 ## Official P4 exercises
 
-1. Introduction and Language Basics (DVAD41)
+1. Introduction and Language Basics
 * [Basic Forwarding](./basic)
 * [Basic Tunneling](./basic_tunnel)
 * [Explicit Congestion Notification](./ecn)
 
-2. Load Balancing (DVAD42)
+2. Load Balancing
 * [Load Balancing](./load_balance)
 * [HULA](./hula)
 
-3. In Network Monitoring, Control and Caching (DVAD43)
+3. In Network Monitoring, Control and Caching
 * [MRI - Telemetry collection](./mri)
 
 ## Ulisse P4 exercises
