@@ -4,7 +4,7 @@
 
 In this exercise, we will be using P4Runtime to send flow entries to the 
 switch instead of using the switch's CLI. We will be building on the same P4
-program that you used in the [basic_tunnel](../basic_tunnel) exercise. The
+program that you used in the [basic_tunnel](../2_basic_tunnel) exercise. The
 P4 program has been renamed to `advanced_tunnel.p4` and has been augmented
 with two counters (`ingressTunnelCounter`, `egressTunnelCounter`) and
 two new actions (`myTunnel_ingress`, `myTunnel_egress`).
@@ -46,7 +46,6 @@ are working as expected.
    
 3. Open another shell and run the starter code:
    ```bash
-   cd ~/tutorials/exercises/p4runtime
    ./mycontroller.py
    ```
    This will install the `advanced_tunnel.p4` program on the switches and push the
@@ -70,7 +69,7 @@ If you see the following error message when running `mycontroller.py`, then
 the gRPC server is not running on one or more switches.
 
 ```
-p4@p4:~/tutorials/exercises/p4runtime$ ./mycontroller.py
+netprog_course/P4lab/exercises/p4runtime$ ./mycontroller.py
 ...
 grpc._channel._Rendezvous: <_Rendezvous of RPC that terminated with (StatusCode.UNAVAILABLE, Connect Failed)>
 ```
@@ -112,7 +111,7 @@ that you need to implement.
 Your job will be to write the tunnel transit rule in the `writeTunnelRules` function
 that will match on tunnel ID and forward packets to the next hop.
 
-![topology](../basic_tunnel/topo.png)
+![topology](../2_basic_tunnel/topo.png)
 
 In this exercise, you will be interacting with some of the classes and methods in
 the `p4runtime_lib` directory. Here is a summary of each of the files in the directory:
@@ -179,10 +178,3 @@ To run the reference solution, you should run the following command from the
 ```bash
 solution/my_controller.py
 ```
-
-
-## Next Steps
-
-Congratulations, your implementation works! Move onto the next assignment
-[mri](../mri)!
-
