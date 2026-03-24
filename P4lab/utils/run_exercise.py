@@ -150,7 +150,7 @@ class ExerciseRunner:
 
     def formatLatency(self, l):
         """ Helper method for parsing link latencies from the topology json. """
-        if isinstance(l, (str, unicode)):
+        if isinstance(l, str):
             return l
         else:
             return str(l) + "ms"
