@@ -20,16 +20,16 @@ def get_if():
     for i in get_if_list():
         if "eth0" in i:
             iface=i
-            break;
+            break
     if not iface:
-        print "Cannot find eth0 interface"
+        print("Cannot find eth0 interface")
         exit(1)
     return iface
 
 def main():
 
     if len(sys.argv)<4:
-        print 'pass 2 arguments: <destination> "<message>" <duration>'
+        print('pass 2 arguments: <destination> "<message>" <duration>')
         exit(1)
 
     addr = socket.gethostbyname(sys.argv[1])

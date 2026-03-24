@@ -13,14 +13,14 @@ def get_if():
     for i in get_if_list():
         if "eth0" in i:
             iface=i
-            break;
+            break
     if not iface:
-        print "Cannot find eth0 interface"
+        print("Cannot find eth0 interface")
         exit(1)
     return iface
 
 def handle_pkt(pkt):
-    print "got a packet"
+    print("got a packet")
     pkt.show2()
 #    hexdump(pkt)
     sys.stdout.flush()
@@ -28,7 +28,7 @@ def handle_pkt(pkt):
 
 def main():
     iface = 'h2-eth0'
-    print "sniffing on %s" % iface
+    print("sniffing on %s" % iface)
     sys.stdout.flush()
     sniff(filter="udp and port 4321", iface = iface,
           prn = lambda x: handle_pkt(x))
